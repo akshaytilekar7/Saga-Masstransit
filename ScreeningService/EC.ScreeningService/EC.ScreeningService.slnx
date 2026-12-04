@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../CoreApplication/EC.Message/EC.Message.csproj" />
+  <Project Path="EC.ScreeningService/EC.ScreeningService.csproj" />
+</Solution>

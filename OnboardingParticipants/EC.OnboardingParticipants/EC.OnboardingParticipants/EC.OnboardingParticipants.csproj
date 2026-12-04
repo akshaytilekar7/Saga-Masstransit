@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-EC.OnboardingParticipants-3aed9e76-fd5c-45d4-87d4-fd0b8c76ca80</UserSecretsId>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="MassTransit" Version="9.2.3" />
+		<PackageReference Include="MassTransit.RabbitMQ" Version="9.2.3" />
+		<PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.12" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\..\..\CoreApplication\EC.Message\EC.Message.csproj" />
+	</ItemGroup>
+	
+</Project>
